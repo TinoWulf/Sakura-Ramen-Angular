@@ -1,7 +1,61 @@
 nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     width: 100%;
-    padding: 32px;
-    >img {
+    height: 112px;
 
+    >img {
+        width: 64px;
+        height: 64px;
+        margin-left: 100px;
+    }
+
+    >div {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        margin-right: 100px;
+
+        a {
+            text-decoration: none;
+            color: rgb(255, 255, 255);
+            font-size: 24px;
+            line-height: 20px;
+
+            &:hover {
+                color: #9F0908;
+            }
+
+            .phone-btn {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                padding: 8px 16px;
+                background: #9F0908;
+                border-radius: 8px;
+                border: 2px solid white;
+
+                &:hover {
+                    background: #dd1616;
+                }
+
+                img {
+                    width: 16px;
+                    height: 16px;
+                }
+
+                p {
+                    text-decoration: none;
+                    color: white;
+                    font-size: 24px;
+                    margin-top: 0;
+                    margin-bottom: 0;
+                }
+            }
+        }
     }
 }

@@ -1,0 +1,32 @@
+section {
+    height: 144px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #0A141E;
+
+    >img {
+        height: 44px;
+        margin-left: 120px;
+    }
+
+    div {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-right: 120px;
+
+        a {
+            &:hover {
+                cursor: pointer;
+            }
+
+            img {
+                height: 40px;
+                width: 40px;
+            }
+        }
+    }
+}

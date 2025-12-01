@@ -5,14 +5,8 @@ import { NavbarComponent } from './navbar/navbar.component';
     selector: 'app-landingPage',
     standalone: true,
     imports: [CommonModule, NavbarComponent],
-    template:  
-    `<section>
-    <h1>Hallo Welt</h1>
-    <app-navbar></app-navbar>
-    <h2>Willkommen auf der Landing Page</h2>
-    </section>
-    `,
-    styleUrls: ['./landingPage.components.scss']
+    templateUrl:  './landingPage.component.html',
+    styleUrls: ['./landingPage.component.scss']
 })
 export class LandingPageComponent {
 

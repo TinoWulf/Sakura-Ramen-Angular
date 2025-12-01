@@ -1,0 +1,38 @@
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 64px;
+
+    h1 {
+        color: #9F0908;
+        font-size: 80px;
+        font-family: 'Raleway-Bold';
+    }
+
+    img {
+        width: 128px;
+        height: 128px;
+    }
+
+    >div {
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+
+        div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+
+        p {
+            font-size: 56px;
+            font-family: 'Economica';
+            font-weight: 600;
+            text-align: center;
+            margin-top: 0;
+        }
+    }
+}
